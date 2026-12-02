@@ -1,12 +1,6 @@
 class Solution {
     public boolean repeatedSubstringPattern(String s) {
-        int n = s.length();
-        for(int i=1; i<=n/2; i++){
-            StringBuilder sb = new StringBuilder();
-            String str = s.substring(0,i);
-            while(sb.length() < n) sb.append(str);
-            if(sb.toString().equals(s)) return true;
-        }
-        return false;
+        String str = s+s;
+        return str.substring(1 , str.length()-1).contains(s);
     }
 }
