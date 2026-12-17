@@ -145,6 +145,7 @@ Let’s grow together — line by line, code by code! 💪
 | [0118-pascals-triangle](https://github.com/bunnybhargavi/Leetcode/tree/master/0118-pascals-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/bunnybhargavi/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/bunnybhargavi/Leetcode/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/bunnybhargavi/Leetcode/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bunnybhargavi/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bunnybhargavi/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/bunnybhargavi/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -397,6 +398,7 @@ Let’s grow together — line by line, code by code! 💪
 | [0078-subsets](https://github.com/bunnybhargavi/Leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/bunnybhargavi/Leetcode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/bunnybhargavi/Leetcode/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/bunnybhargavi/Leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/bunnybhargavi/Leetcode/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/bunnybhargavi/Leetcode/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/bunnybhargavi/Leetcode/tree/master/0389-find-the-difference) |
