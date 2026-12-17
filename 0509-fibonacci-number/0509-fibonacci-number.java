@@ -1,12 +1,12 @@
 class Solution {
     public int fib(int n) {
         if(n <= 1) return n;
-        int a =0;
-        int b =1;
-        for(int i =2; i<= n; i++){
-            int nxt = a+b;
+        int a = 0;
+        int b = 1;
+        for(int i=2; i<=n; i++){
+            int c = a+b;
             a = b;
-            b = nxt;
+            b= c;
         }
         return b;
     }
