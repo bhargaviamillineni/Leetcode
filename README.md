@@ -143,6 +143,7 @@ Let’s grow together — line by line, code by code! 💪
 | [0088-merge-sorted-array](https://github.com/bunnybhargavi/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/bunnybhargavi/Leetcode/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/bunnybhargavi/Leetcode/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/bunnybhargavi/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/bunnybhargavi/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/bunnybhargavi/Leetcode/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/bunnybhargavi/Leetcode/tree/master/0136-single-number) |
@@ -446,6 +447,7 @@ Let’s grow together — line by line, code by code! 💪
 | [0055-jump-game](https://github.com/bunnybhargavi/Leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/bunnybhargavi/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/bunnybhargavi/Leetcode/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/bunnybhargavi/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/bunnybhargavi/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/bunnybhargavi/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/bunnybhargavi/Leetcode/tree/master/0213-house-robber-ii) |
