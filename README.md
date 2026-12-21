@@ -151,6 +151,7 @@ Let’s grow together — line by line, code by code! 💪
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bunnybhargavi/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/bunnybhargavi/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/bunnybhargavi/Leetcode/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/bunnybhargavi/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/bunnybhargavi/Leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/bunnybhargavi/Leetcode/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/bunnybhargavi/Leetcode/tree/master/0204-count-primes) |
@@ -483,6 +484,7 @@ Let’s grow together — line by line, code by code! 💪
 | [0141-linked-list-cycle](https://github.com/bunnybhargavi/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/bunnybhargavi/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/bunnybhargavi/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/bunnybhargavi/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/bunnybhargavi/Leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/bunnybhargavi/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/bunnybhargavi/Leetcode/tree/master/0217-contains-duplicate) |
@@ -542,6 +544,7 @@ Let’s grow together — line by line, code by code! 💪
 | [0056-merge-intervals](https://github.com/bunnybhargavi/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/bunnybhargavi/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/bunnybhargavi/Leetcode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/bunnybhargavi/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/bunnybhargavi/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/bunnybhargavi/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/bunnybhargavi/Leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -621,6 +624,7 @@ Let’s grow together — line by line, code by code! 💪
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/bunnybhargavi/Leetcode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/bunnybhargavi/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/bunnybhargavi/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0767-reorganize-string](https://github.com/bunnybhargavi/Leetcode/tree/master/0767-reorganize-string) |
@@ -791,6 +795,7 @@ Let’s grow together — line by line, code by code! 💪
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/bunnybhargavi/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/bunnybhargavi/Leetcode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/bunnybhargavi/Leetcode/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/bunnybhargavi/Leetcode/tree/master/0190-reverse-bits) |
 | [0347-top-k-frequent-elements](https://github.com/bunnybhargavi/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/bunnybhargavi/Leetcode/tree/master/0912-sort-an-array) |
@@ -971,4 +976,8 @@ Let’s grow together — line by line, code by code! 💪
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/bunnybhargavi/Leetcode/tree/master/1201-ugly-number-iii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/bunnybhargavi/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
